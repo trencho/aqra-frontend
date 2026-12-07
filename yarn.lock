@@ -207,12 +207,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@capacitor/ios@npm:8.6.3":
-  version: 8.6.3
-  resolution: "@capacitor/ios@npm:8.6.3"
+"@capacitor/ios@npm:9.0.0":
+  version: 9.0.0
+  resolution: "@capacitor/ios@npm:9.0.0"
   peerDependencies:
-    "@capacitor/core": ^8.6.0
-  checksum: 10c0/af11c28abb92c60df651b9f4317861bc19c3d62c5f427146bb63cf276569c7617b26f3f208afb35b5ead6e9304749bd421d568aa0bac7a661477a25736e76ba2
+    "@capacitor/core": ^9.0.0
+  checksum: 10c0/e54ce9c67dc7ad2e6042cde87af0bb4bea36baefd9b28e2f05acf3d6256470f5e6d522710b1f44e682691e2d59ea178bc3da638dc09083134663d9292216ec18
   languageName: node
   linkType: hard
 
@@ -1723,7 +1723,7 @@ __metadata:
     "@capacitor/android": "npm:8.6.3"
     "@capacitor/cli": "npm:8.6.3"
     "@capacitor/core": "npm:9.0.0"
-    "@capacitor/ios": "npm:8.6.3"
+    "@capacitor/ios": "npm:9.0.0"
     "@eslint/js": "npm:10.0.1"
     "@fontsource/roboto": "npm:5.3.0"
     "@fortawesome/fontawesome-svg-core": "npm:7.3.1"
