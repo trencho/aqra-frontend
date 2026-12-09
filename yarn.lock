@@ -160,18 +160,18 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@capacitor/android@npm:9.0.0":
-  version: 9.0.0
-  resolution: "@capacitor/android@npm:9.0.0"
+"@capacitor/android@npm:9.1.0":
+  version: 9.1.0
+  resolution: "@capacitor/android@npm:9.1.0"
   peerDependencies:
-    "@capacitor/core": ^9.0.0
-  checksum: 10c0/594af9684f3066f65a0fbca1dfbd832f2b262007b19006d7dbeacfc62414edd9dbe3bb3cd2a04dc0eb7ee73bac96b8f4639e198720349eff36217539e71111a6
+    "@capacitor/core": ^9.1.0
+  checksum: 10c0/d66dfa8ebdce6e63c28d016df92a7221e84ae776ad360078f94d0883692b9764cf14cb86400a6e58b5cb1d6abb703ceb252aaa211cbab5b7ea7ef5cc4e0f37f7
   languageName: node
   linkType: hard
 
-"@capacitor/cli@npm:9.0.0":
-  version: 9.0.0
-  resolution: "@capacitor/cli@npm:9.0.0"
+"@capacitor/cli@npm:9.1.0":
+  version: 9.1.0
+  resolution: "@capacitor/cli@npm:9.1.0"
   dependencies:
     "@ionic/cli-framework-output": "npm:^2.2.8"
     "@ionic/utils-subprocess": "npm:^3.0.1"
@@ -195,25 +195,25 @@ __metadata:
   bin:
     cap: bin/capacitor
     capacitor: bin/capacitor
-  checksum: 10c0/3cf1e8b0dc5047ce8ffd3bac13a162381d69bb0f5f491b33a2732b2b779aa6bcea3fda9707995c87e161f86dff0f5af1d84b59cb00af27b61d424924f55ec800
+  checksum: 10c0/739cfedb66d860813b1f70bb3063bf6c5cfc6d833eedf3126090acf89485b8045a18657c5a6a5da1b0f8dbec63dae46ec9f4979c28cc604102a4964fab46473d
   languageName: node
   linkType: hard
 
-"@capacitor/core@npm:9.0.0":
-  version: 9.0.0
-  resolution: "@capacitor/core@npm:9.0.0"
+"@capacitor/core@npm:9.1.0":
+  version: 9.1.0
+  resolution: "@capacitor/core@npm:9.1.0"
   dependencies:
     tslib: "npm:^2.1.0"
-  checksum: 10c0/d92162e3da79ddfbd9ae525e49b43dbcd982aac4ffb27cc241783b89ed7a90c634139218862eb9c0b4c91678ccb4c25e10731b0fa8f1edcfa1cbf197a910ec07
+  checksum: 10c0/8a34b53c5300dad2570bc6b40f395a9002f59f5996f3da2724c508a6bd2979106026375949b461d0dec9026bde1152414ff6170dc9bd99eb192f875bd4c3050d
   languageName: node
   linkType: hard
 
-"@capacitor/ios@npm:9.0.0":
-  version: 9.0.0
-  resolution: "@capacitor/ios@npm:9.0.0"
+"@capacitor/ios@npm:9.1.0":
+  version: 9.1.0
+  resolution: "@capacitor/ios@npm:9.1.0"
   peerDependencies:
-    "@capacitor/core": ^9.0.0
-  checksum: 10c0/e54ce9c67dc7ad2e6042cde87af0bb4bea36baefd9b28e2f05acf3d6256470f5e6d522710b1f44e682691e2d59ea178bc3da638dc09083134663d9292216ec18
+    "@capacitor/core": ^9.1.0
+  checksum: 10c0/70b816e3b50ba306228b718022b377b45ccce7aae074d8e2c2c189199ab21d8e0d0c380ade4c5da710c277c8345cdbd38bc71d3070caae22e622504e13922be7
   languageName: node
   linkType: hard
 
@@ -317,10 +317,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@fontsource/roboto@npm:5.3.0":
-  version: 5.3.0
-  resolution: "@fontsource/roboto@npm:5.3.0"
-  checksum: 10c0/68420d2c669ba05f0ea466343151c6d2efff85b05cedbf0f990c58635d86035cae5e7c4904db9abc7b9fd21c5ad179788243ec9dff0c30dfab90679ae2d226f9
+"@fontsource/roboto@npm:5.3.1":
+  version: 5.3.1
+  resolution: "@fontsource/roboto@npm:5.3.1"
+  checksum: 10c0/f16d810cf234b42fe5de8663bb81bb4629b7714d6dd9fdb6ce1e363645b2a419eb52ae3a18e526248f979845a11e306610dc575a0e4e04b8bc6eabac91954d46
   languageName: node
   linkType: hard
 
@@ -1267,20 +1267,20 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@volar/language-core@npm:2.4.30":
-  version: 2.4.30
-  resolution: "@volar/language-core@npm:2.4.30"
+"@volar/language-core@npm:2.4.32":
+  version: 2.4.32
+  resolution: "@volar/language-core@npm:2.4.32"
   dependencies:
-    "@volar/source-map": "npm:2.4.30"
-  checksum: 10c0/4cf272ac88f7ab02cf159ca1169e34f6cf757a75a40903454fe9600b5b6209a383ec37f5f99319e946c39ff56d657049114a52a84eb7c322a8e2a1e628e0c3e2
+    "@volar/source-map": "npm:2.4.32"
+  checksum: 10c0/0c55e4325747854c4c8e03c3585084357174790ceb986b584581960916c789e0fcbd24613a33b53445916651dca36ad62c1896e2c3a536d43a0906fb4b9ac111
   languageName: node
   linkType: hard
 
-"@volar/language-service@npm:2.4.30":
-  version: 2.4.30
-  resolution: "@volar/language-service@npm:2.4.30"
+"@volar/language-service@npm:2.4.32":
+  version: 2.4.32
+  resolution: "@volar/language-service@npm:2.4.32"
   dependencies:
-    "@volar/language-core": "npm:2.4.30"
+    "@volar/language-core": "npm:2.4.32"
     vscode-languageserver-protocol: "npm:^3.17.5"
     vscode-languageserver-textdocument: "npm:^1.0.11"
     vscode-uri: "npm:^3.0.8"
@@ -1289,23 +1289,23 @@ __metadata:
   peerDependenciesMeta:
     typescript:
       optional: true
-  checksum: 10c0/c41b53bdc15137577c1b6b1cb517d43addcb35a13e951b09a163c97521663f7e4ec4963e74e9a66a3b44828cd3580e21b1d6c44114ba0fe760a7251105aefbc3
+  checksum: 10c0/fa464ebdf71bdfbf493fda60920d8ce619c389975920a1e679f2863d31e718cc26a91f4dcb7d78a6a6a997718c97cfe02615f2783f4d542e8852b6d3abf7c350
   languageName: node
   linkType: hard
 
-"@volar/source-map@npm:2.4.30":
-  version: 2.4.30
-  resolution: "@volar/source-map@npm:2.4.30"
-  checksum: 10c0/08a18d5c8f7356bd8fb3e1dcfe3a6200a4553289ca5c6ce62e342839183446937ae0784ef5496ce73a0004fb5b9e7de31de63081b8255911aa9e8ea92a568343
+"@volar/source-map@npm:2.4.32":
+  version: 2.4.32
+  resolution: "@volar/source-map@npm:2.4.32"
+  checksum: 10c0/952675b8cbf63341c6c48ec61eee7098b19b74d0a60895ae203c32f23a6bda62a3415142aec2604e915dc32c1aef2eb9d5b788bb05fbb85bb4a4546be0a7e17e
   languageName: node
   linkType: hard
 
-"@volar/typescript@npm:2.4.30":
-  version: 2.4.30
-  resolution: "@volar/typescript@npm:2.4.30"
+"@volar/typescript@npm:2.4.32":
+  version: 2.4.32
+  resolution: "@volar/typescript@npm:2.4.32"
   dependencies:
-    "@volar/language-core": "npm:2.4.30"
-    "@volar/language-service": "npm:2.4.30"
+    "@volar/language-core": "npm:2.4.32"
+    "@volar/language-service": "npm:2.4.32"
     path-browserify: "npm:^1.0.1"
     vscode-uri: "npm:^3.0.8"
   peerDependencies:
@@ -1313,7 +1313,7 @@ __metadata:
   peerDependenciesMeta:
     typescript:
       optional: true
-  checksum: 10c0/867bbccb9a94edc8c84a82beab7a81631ffa0cd3c8d251fc9b83e5b183c26bb442a1c4cfbe27c2a6020dc7b748808e43083e4d81d09f26e225ffd15ec28d68d4
+  checksum: 10c0/6a8eaa28a370fbc53992f204be11475c0831a667dae6e6833484125f4c39beb943970e9f353015ae94915b4c998e1b781d291ea665832d6931c5e209327e9e6c
   languageName: node
   linkType: hard
 
@@ -1470,18 +1470,18 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@vue/language-core@npm:3.3.14":
-  version: 3.3.14
-  resolution: "@vue/language-core@npm:3.3.14"
+"@vue/language-core@npm:3.4.0":
+  version: 3.4.0
+  resolution: "@vue/language-core@npm:3.4.0"
   dependencies:
-    "@volar/language-core": "npm:2.4.30"
+    "@volar/language-core": "npm:2.4.32"
     "@vue/compiler-dom": "npm:^3.5.0"
     "@vue/shared": "npm:^3.5.0"
     alien-signals: "npm:^3.2.1"
     muggle-string: "npm:^0.4.1"
     path-browserify: "npm:^1.0.1"
     picomatch: "npm:^4.0.4"
-  checksum: 10c0/2509646d71906ba8495ba08ab2aa9cc3763ee03c13e359e07269643ff82625d5f836f920155f9f57ed7942a23e3ca666a83435b66649ca46c2229a530b7061c1
+  checksum: 10c0/de74de553a58a27dc669dcc756e23e4ae93be638dfa07e54746c4fe24dfefbc5f3e48c297a8841756e6363a6698b33c337b4f5701c597a6fa4cc5ba66f68e6a4
   languageName: node
   linkType: hard
 
@@ -1721,12 +1721,12 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "aqra@workspace:."
   dependencies:
-    "@capacitor/android": "npm:9.0.0"
-    "@capacitor/cli": "npm:9.0.0"
-    "@capacitor/core": "npm:9.0.0"
-    "@capacitor/ios": "npm:9.0.0"
+    "@capacitor/android": "npm:9.1.0"
+    "@capacitor/cli": "npm:9.1.0"
+    "@capacitor/core": "npm:9.1.0"
+    "@capacitor/ios": "npm:9.1.0"
     "@eslint/js": "npm:10.0.1"
-    "@fontsource/roboto": "npm:5.3.0"
+    "@fontsource/roboto": "npm:5.3.1"
     "@fortawesome/fontawesome-svg-core": "npm:7.3.1"
     "@fortawesome/free-brands-svg-icons": "npm:7.3.1"
     "@fortawesome/free-solid-svg-icons": "npm:7.3.1"
@@ -1764,7 +1764,7 @@ __metadata:
     vue-eslint-parser: "npm:10.5.1"
     vue-i18n: "npm:11.4.25"
     vue-router: "npm:5.6.1"
-    vue-tsc: "npm:3.3.14"
+    vue-tsc: "npm:3.4.0"
     vuetify: "npm:4.3.6"
   languageName: unknown
   linkType: soft
@@ -5000,17 +5000,17 @@ __metadata:
   languageName: node
   linkType: hard
 
-"vue-tsc@npm:3.3.14":
-  version: 3.3.14
-  resolution: "vue-tsc@npm:3.3.14"
+"vue-tsc@npm:3.4.0":
+  version: 3.4.0
+  resolution: "vue-tsc@npm:3.4.0"
   dependencies:
-    "@volar/typescript": "npm:2.4.30"
-    "@vue/language-core": "npm:3.3.14"
+    "@volar/typescript": "npm:2.4.32"
+    "@vue/language-core": "npm:3.4.0"
   peerDependencies:
     typescript: ">=5.0.0"
   bin:
     vue-tsc: ./bin/vue-tsc.js
-  checksum: 10c0/1ae61d57a3af3e0b63a3ed72e351cac9e09b718d26bcb21b926e12dda6b95bfb2dbf4c9d534cc2b3236defc5512c67689b98f76426ccdfb7cf2942d4f6fffd9c
+  checksum: 10c0/d6d12f9297d3ec0df3ec230997704d20cd6e2f8abce151abb3fa0ccef5f2c3917adde8a69e5ecacbff255035bb3a5e2bd30b98c9ff9fb82b8320d3721fdba66f
   languageName: node
   linkType: hard
 
