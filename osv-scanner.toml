@@ -44,3 +44,11 @@ reason = "braces <= 3.0.3 has no fixed release (3.0.3 is the latest on npm, chec
 # 2026-10-23; OSV still lists it. Extended a month: delete the entry once OSV drops it.
 # Reviewed 2026-10-03. Unlike the brace-expansion advisories cleared the same day (a fixed 5.0.12
 # exists, so the `resolutions` pin was moved to it), this one has nothing to upgrade to.
+
+[[IgnoredVulns]]
+id = "GHSA-mp7h-j8pr-w35w"
+ignoreUntil = 2027-01-09
+reason = "OSV data error, not an exposure. The advisory fixes vue-i18n 9.x-11.x in 11.4.14 and this repo runs 11.4.25. OSV imported the unfixed v7-v8 range (< 9.0.0) as `introduced: 7.0.0` with no upper bound, so every vue-i18n from 7.0.0 up matches. Re-review 2027-01-09, or drop this entry once `curl https://api.osv.dev/v1/vulns/GHSA-mp7h-j8pr-w35w` shows a bound on the 7.0.0 range."
+# Checked 2026-12-09: OSV's record keeps `last_known_affected_version_range: "< 9.0.0"` in
+# database_specific but its SEMVER events for that range are [{introduced: 7.0.0}] alone.
+# GitHub's own advisory lists the three ranges correctly.
